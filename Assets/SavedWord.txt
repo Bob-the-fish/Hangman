@@ -1,0 +1,1 @@
+eat|0|4|0|0||a,c,d,e,f,g,i,j,k,l,o,p,q,r,s,t,u,v,w,x,y,z
